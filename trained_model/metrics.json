@@ -1,0 +1,15 @@
+{
+  "trained_at": "2026-12-17 22:00:14",
+  "dataset_dir": "data\\plantvillage",
+  "num_classes": 15,
+  "image_size": 96,
+  "epochs_completed": 1,
+  "batch_size": 4,
+  "train_samples": 14446,
+  "val_samples": 3096,
+  "test_samples": 3096,
+  "final_train_accuracy": 49.65,
+  "final_val_accuracy": 59.43,
+  "test_loss": 1.2722,
+  "test_accuracy": 59.5
+}
